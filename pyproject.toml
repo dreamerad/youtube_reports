@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube_stats"
+version = "0.1.0"
+dependencies = [
+    "tabulate==0.9.0",
+    "pytest==7.4.3",
+    "pytest-cov==4.1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["youtube_stats*"]
+exclude = ["tests*", "screenshots*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
