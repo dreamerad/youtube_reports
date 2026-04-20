@@ -4,7 +4,7 @@ CLI приложение для анализа метрик YouTube видео.
 
 ### 1. Клонирование проекта
 ```bash
-git clone 
+git clone git@github.com:dreamerad/youtube_reports.git
 cd youtube_reports
 ```
 
